@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-22T14:15:09 IST" name="Default suite" finished-at="2026-02-22T14:16:18 IST" duration-ms="68447">
+    <groups>
+    </groups>
+    <test started-at="2026-02-22T14:15:09 IST" name="Default test" finished-at="2026-02-22T14:16:18 IST" duration-ms="68447">
+      <class name="test.automation_tasing23jan.dataproviderannotation">
+        <test-method signature="login_user(java.lang.String,java.lang.String)[pri:0, instance:test.automation_tasing23jan.dataproviderannotation@41d477ed]" started-at="2026-02-22T14:15:09 IST" name="login_user" data-provider="data" finished-at="2026-02-22T14:16:01 IST" duration-ms="51522" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_user -->
+        <test-method signature="login_user(java.lang.String,java.lang.String)[pri:0, instance:test.automation_tasing23jan.dataproviderannotation@41d477ed]" started-at="2026-02-22T14:16:01 IST" name="login_user" data-provider="data" finished-at="2026-02-22T14:16:18 IST" duration-ms="16875" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[locked_out_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_user -->
+      </class> <!-- test.automation_tasing23jan.dataproviderannotation -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
